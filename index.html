@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>NGC 1052 DF2 / DF4 / DF9 — published numbers</title>
+<style>
+:root{--bg:#0f0f12;--card:#1a1a22;--ink:#e8e6f0;--mute:#9a96a8;--acc:#7c6bff;--line:#2e2e3a;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{padding:16px 20px;border-bottom:1px solid var(--line);background:#141418}
+h1{margin:0;font-size:20px;font-weight:600}
+header p{margin:6px 0 0;color:var(--mute);font-size:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 20px}
+nav button{background:#252530;color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:13px}
+nav button.on{background:var(--acc)}
+main{padding:0 20px 40px;max-width:960px;margin:0 auto}
+input{width:100%;padding:10px;border-radius:6px;border:1px solid var(--line);background:#141418;color:#fff;margin:8px 0 16px}
+table{width:100%;border-collapse:collapse;margin:8px 0 28px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+th{background:#1e1e28;font-weight:600}
+section{display:none}section.on{display:block}
+.note{color:var(--mute);font-size:13px;margin:4px 0 12px}
+a{color:#9d8fff}
+</style>
+</head>
+<body>
+<header>
+<h1>NGC 1052-DF2, DF4, DF9</h1>
+<p>Published measurements only. Sources linked. No interpretation.</p>
+</header>
+<nav>
+<button class="on" data-t="dist">Distances</button>
+<button data-t="kin">Kinematics</button>
+<button data-t="struct">Structure</button>
+<button data-t="mast">Archives</button>
+</nav>
+<main>
+<input id="q" placeholder="filter"/>
+<section class="on" id="dist">
+<h2>Distances</h2>
+<div class="note">Multiple methods give different values. Both are listed.</div>
+<table>
+<tr><th>Object</th><th>Method</th><th>Distance (Mpc)</th><th>Reference</th></tr>
+<tr><td>DF2</td><td>SBF (2018)</td><td>19.0 ± 1.7</td><td>van Dokkum et al. 2018</td></tr>
+<tr><td>DF2</td><td>HST TRGB</td><td>22.1 ± 1.2 (later 21.7)</td><td>Shen et al. 2021 / 2023</td></tr>
+<tr><td>DF2</td><td>SBF (2026)</td><td>17.7 ± 1.4</td><td>arXiv:2606.05144</td></tr>
+<tr><td>DF2</td><td>JWST TRGB</td><td>17.6 ± 0.6</td><td>arXiv:2606.05144</td></tr>
+<tr><td>DF2</td><td>GC velocity dispersion distance</td><td>16.2 ± 1.3 (stat) ± 1.1 (sys)</td><td>Beasley et al. 2025</td></tr>
+<tr><td>DF4</td><td>HST TRGB</td><td>20.0 ± 1.6</td><td>Danieli et al. 2020</td></tr>
+<tr><td>DF4</td><td>SBF (2026)</td><td>18.8 ± 1.7</td><td>arXiv:2606.05144</td></tr>
+<tr><td>DF9</td><td>SBF (2026)</td><td>18.7 ± 1.5</td><td>arXiv:2606.05144</td></tr>
+<tr><td>NGC 1052</td><td>SBF</td><td>21.3 ± 1.7</td><td>arXiv:2606.05144</td></tr>
+</table>
+</section>
+<section id="kin">
+<h2>Kinematics</h2>
+<table>
+<tr><th>Object</th><th>Measurement</th><th>Value (km/s)</th><th>Reference</th></tr>
+<tr><td>DF2</td><td>Stellar σ (KCWI)</td><td>8.5 +2.3 / −3.1</td><td>Danieli et al. 2019</td></tr>
+<tr><td>DF2</td><td>Stellar σ (MUSE)</td><td>10.8 +3.2 / −4.0</td><td>Emsellem et al. 2019</td></tr>
+<tr><td>DF2</td><td>GC system σ (16 GCs)</td><td>14.86 +3.89 / −2.83</td><td>Fahrion et al. 2025</td></tr>
+<tr><td>DF2</td><td>GC system σ (drop GC101)</td><td>8.63 +2.88 / −2.14</td><td>Fahrion et al. 2025</td></tr>
+<tr><td>DF2</td><td>Systemic velocity</td><td>~1793–1805</td><td>multiple</td></tr>
+<tr><td>DF4</td><td>Stellar σ</td><td>8.0 +2.3 / −1.9</td><td>Danieli et al. 2023</td></tr>
+<tr><td>DF4</td><td>GC σ (7 GCs)</td><td>4.2 +4.4 / −2.2</td><td>van Dokkum et al. 2019</td></tr>
+<tr><td>DF4</td><td>Systemic velocity</td><td>1444.6 +7.8 / −7.7</td><td>van Dokkum et al. 2019</td></tr>
+<tr><td>DF9</td><td>Stellar σ</td><td>6.5 +3.9 / −4.3</td><td>Keim et al. 2026</td></tr>
+<tr><td>DF9</td><td>Systemic velocity</td><td>1680 ± 10</td><td>Gannon et al. 2023</td></tr>
+</table>
+</section>
+<section id="struct">
+<h2>Structure</h2>
+<table>
+<tr><th>Object</th><th>Quantity</th><th>Value</th><th>Notes</th></tr>
+<tr><td>DF2</td><td>R_e</td><td>~2.2 kpc at ~20 Mpc</td><td>scales with distance</td></tr>
+<tr><td>DF2</td><td>Sérsic n</td><td>0.6</td><td>van Dokkum et al. 2018</td></tr>
+<tr><td>DF2</td><td>M_star</td><td>~2 × 10^8 M⊙ at ~20 Mpc</td><td>scales ~D²</td></tr>
+<tr><td>DF4</td><td>R_e</td><td>~1.6 kpc at 20 Mpc</td><td>n = 0.79</td></tr>
+<tr><td>DF9</td><td>R_e</td><td>11.1 arcsec = 1.08 kpc at 20 Mpc</td><td>Gannon et al. 2023</td></tr>
+<tr><td>DF9</td><td>M_star</td><td>1.3–1.4 × 10^8 M⊙</td><td>at assumed ~20 Mpc</td></tr>
+</table>
+</section>
+<section id="mast">
+<h2>Archives</h2>
+<table>
+<tr><th>Facility</th><th>Program / note</th><th>Access</th></tr>
+<tr><td>HST</td><td>GO 14644, 15851 (DF2 TRGB), 16912 (trail)</td><td>mast.stsci.edu</td></tr>
+<tr><td>JWST</td><td>Pure parallel observations of DF2 (TRGB 17.6 ± 0.6 Mpc)</td><td>MAST; arXiv:2606.05144</td></tr>
+<tr><td>ESO MUSE</td><td>2101.B-5008, 110.23P4.001</td><td>archive.eso.org</td></tr>
+<tr><td>Keck</td><td>KCWI / DEIMOS / LRIS</td><td>paper tables</td></tr>
+<tr><td>SIMBAD</td><td>Identifiers and coordinates</td><td>simbad.cds.unistra.fr</td></tr>
+</table>
+<div class="note">Raw frames and catalogs are on the archives above. This page lists published summary numbers only.</div>
+</section>
+</main>
+<script>
+const buttons=[...document.querySelectorAll('nav button')];
+const secs=[...document.querySelectorAll('section')];
+buttons.forEach(b=>b.onclick=()=>{
+  buttons.forEach(x=>x.classList.remove('on'));
+  secs.forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');
+  document.getElementById(b.dataset.t).classList.add('on');
+});
+document.getElementById('q').oninput=e=>{
+  const t=e.target.value.toLowerCase();
+  document.querySelectorAll('section.on tr').forEach(r=>{
+    if(r.querySelector('th')) return;
+    r.style.display=r.innerText.toLowerCase().includes(t)?'':'none';
+  });
+};
+</script>
+</body>
+</html>
